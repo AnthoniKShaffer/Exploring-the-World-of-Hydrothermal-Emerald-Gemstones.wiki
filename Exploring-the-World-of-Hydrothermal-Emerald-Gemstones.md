@@ -1,3 +1,5 @@
+![](https://www.cubiczirconiagem.com/images/slide/cz_lab_created_diamond_gem.jpg)
+
 <div>
 <div>
 <div>
@@ -12,28 +14,7 @@
 <h2 style="text-align: justify;"><strong>What are emeralds?</strong></h2>
 <h2 class="zfr3Q JYVBee CDt4Ke" dir="ltr" style="text-align: justify;">&nbsp;</h2>
 <p style="text-align: justify;" dir="ltr"><span>For generations, people have been captivated by the vivid green colour of emeralds, which has led to their veneration. Resisting these magnificent diamonds' timeless elegance and rich heritage is difficult. However, the emerald business has undergone a revolution because of a cutting-edge procedure known as hydrothermal synthesis, which has made it possible to produce beautiful lab-grown emeralds identical to their natural counterparts.&nbsp;</span></p>
-<p style="text-align: justify;" dir="ltr"><span>If you are wondering if these can be lab-grown, then you don&rsquo;t have to be because, yes, they are now</span><a href="https://www.cubiczirconiagem.com/"><span>&nbsp;</span><span>lab grown gemstone</span></a><span>.&nbsp;</span><span>An artificial emerald is a manufactured one. Made in a lab rather than on the earth's surface, it has the same chemistry, resilience to scratches, and colour as a real emerald. It is distinct from emerald imitators, which are objects designed to resemble emeralds.</span></p>
-<p style="text-align: justify;" dir="ltr"><span></span></p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div></div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div><img src="https://lh5.googleusercontent.com/ztPGXJbcctkK666YdbQPGtZaMVk717qV6QQQa3baPZCsAIVGwq-Nx1zbyUx0LpIK_3dos6dupZSbnlr3UjzPGghjWKoqwfnDFJiOBMND1skxDEeh5tmEEH18UckkHEB4HA=w1280" border="0" alt="ztPGXJbcctkK666YdbQPGtZaMVk717qV6QQQa3baPZCsAIVGwq-Nx1zbyUx0LpIK_3dos6dupZSbnlr3UjzPGghjWKoqwfnDFJiOBMND1skxDEeh5tmEEH18UckkHEB4HA=w1280" width="578" height="236" style="display: block; margin-left: auto; margin-right: auto;" /></div>
+<p style="text-align: justify;" dir="ltr"><span>If you are wondering if these can be lab-grown, then you don&rsquo;t have to be because, yes, they are now</span><a href="https://www.cubiczirconiagem.com/"><span>&nbsp;</span><span>lab grown gemstone</span></a><span>.&nbsp;</span><span>An artificial emerald is a manufactured one. Made in a lab rather than on the earth's surface, it has the same chemistry, resilience to scratches, and colour as a real emerald. It is distinct from emerald imitators, which are objects designed to resemble emeralds.</span><span></span></p>
 </div>
 </div>
 </div>
@@ -59,7 +40,6 @@
 </div>
 </div>
 <h2><strong>What are the peculiarities of hydrothermal emeralds?</strong></h2>
-<h2 class="zfr3Q JYVBee CDt4Ke" dir="ltr">&nbsp;</h2>
 <p dir="ltr"><span>Here are some of the characteristics of this emerald.</span></p>
 <p dir="ltr"><span></span></p>
 <ul class="n8H08c UVNKR">
@@ -141,32 +121,11 @@
 </div>
 </div>
 <div>
-<div>
-<div>
-<div>
 <div></div>
-</div>
-</div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div>
-<div><img src="https://lh5.googleusercontent.com/JkL4Fzu5owDi3Ae0EEUSfPx3PyXEvFww6qqusDDQmYnIevo3OuVfhZs5qiaqHj7fSkfMDqbl4ic9m0WQDyZhgBzAvTMpNfO7tQSYi97uO5ZlX_Cp6S6cdYtqsKmXP8I3Nw=w1280" border="0" alt="JkL4Fzu5owDi3Ae0EEUSfPx3PyXEvFww6qqusDDQmYnIevo3OuVfhZs5qiaqHj7fSkfMDqbl4ic9m0WQDyZhgBzAvTMpNfO7tQSYi97uO5ZlX_Cp6S6cdYtqsKmXP8I3Nw=w1280" style="display: block; margin-left: auto; margin-right: auto;" /></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
 <div>
 <div>
 <div><span style="font-size: 14pt; letter-spacing: -0.004em; text-align: justify;"></span></div>
 <h2><span style="font-size: 18pt;"><strong><span style="letter-spacing: -0.004em; text-align: justify;">Market Value</span></strong></span></h2>
-</div>
 </div>
 </div>
 </div>
